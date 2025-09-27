@@ -27,7 +27,7 @@ npm install
 Inicia la aplicación en modo desarrollo:
 
 ```bash
-npm start
+npm run dev
 ```
 
 Abre [http://localhost:3000](http://localhost:3000) para ver la app en tu navegador.
@@ -43,7 +43,7 @@ Abre [http://localhost:3000](http://localhost:3000) para ver la app en tu navega
 - API de [Giphy](https://giphy.com/)
 - Ing Alejandro Volcan
 
-##
+## Demo
 
 [Demo](https://reactgifsav.netlify.app)
 
